@@ -2,6 +2,8 @@
 
 Món quà Giáng sinh dành riêng cho **Lê Hoài Anh**. Trang mở đầu ở ngôi làng tuyết, đi qua những biểu tượng Giáng sinh, góc lò sưởi, album 16 ảnh, cây điều ước và hộp quà. Lá thư nằm bên trong hộp. Cuối hành trình có một tấm thiệp có thể lưu về máy.
 
+https://christmas-web-beige.vercel.app
+
 ## Xem trên Windows
 
 Nhấp đúp **Mo-thiep.cmd** trong thư mục này để mở [bản hoàn chỉnh](http://127.0.0.1:4186/). Khi tệp lệnh mở máy chủ mới, giữ cửa sổ đó trong lúc xem. Dừng bằng Ctrl+C. Tệp này dùng Node.js và các gói đã cài tại dự án. Trang được phục vụ qua HTTP trên chính máy này.
