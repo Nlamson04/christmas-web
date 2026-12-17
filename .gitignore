@@ -1,11 +1,6 @@
 node_modules/
 dist/
-photos/
-audio/
-public/assets/photos/
-public/assets/audio/
 screenshots/
 reports/
 *.blend1
 .env*
-
